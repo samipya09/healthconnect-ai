@@ -1,0 +1,127 @@
+
+{
+    "name": "HealthConnect AI Resource Library",
+    "version": "1.0.0",
+    "description": "A curated directory of trusted health education and healthcare resources.",
+    "resources": [
+        {
+            "id": "medlineplus",
+            "name": "MedlinePlus",
+            "organization": "U.S. National Library of Medicine",
+            "url": "https://medlineplus.gov/",
+            "category": "Health Education",
+            "description": "Accessible information about health conditions, medical tests, medications and general wellness.",
+            "topics": [
+                "medical terminology",
+                "health conditions",
+                "diabetes",
+                "blood pressure",
+                "medications",
+                "medical tests"
+            ]
+        },
+        {
+            "id": "cdc",
+            "name": "Centers for Disease Control and Prevention",
+            "organization": "CDC",
+            "url": "https://www.cdc.gov/",
+            "category": "Public Health",
+            "description": "Public health information, disease prevention, vaccination and health education resources.",
+            "topics": [
+                "infectious diseases",
+                "vaccines",
+                "disease prevention",
+                "public health",
+                "travel health"
+            ]
+        },
+        {
+            "id": "nih",
+            "name": "National Institutes of Health",
+            "organization": "NIH",
+            "url": "https://www.nih.gov/",
+            "category": "Medical Research",
+            "description": "Health research and scientific information about diseases, treatments and human health.",
+            "topics": [
+                "medical research",
+                "clinical studies",
+                "chronic diseases",
+                "human health"
+            ]
+        },
+        {
+            "id": "who",
+            "name": "World Health Organization",
+            "organization": "WHO",
+            "url": "https://www.who.int/",
+            "category": "Global Health",
+            "description": "International health information, disease prevention and global public health guidance.",
+            "topics": [
+                "global health",
+                "nutrition",
+                "infectious diseases",
+                "health emergencies",
+                "disease prevention"
+            ]
+        },
+        {
+            "id": "nimh",
+            "name": "National Institute of Mental Health",
+            "organization": "NIMH",
+            "url": "https://www.nimh.nih.gov/",
+            "category": "Mental Health",
+            "description": "Educational resources and research about mental health conditions.",
+            "topics": [
+                "mental health",
+                "anxiety",
+                "depression",
+                "stress",
+                "mental health research"
+            ]
+        },
+        {
+            "id": "hrsa",
+            "name": "HRSA Find a Health Center",
+            "organization": "Health Resources and Services Administration",
+            "url": "https://findahealthcenter.hrsa.gov/",
+            "category": "Healthcare Access",
+            "description": "A directory for finding federally supported health centers in the United States.",
+            "topics": [
+                "healthcare access",
+                "community health centers",
+                "affordable healthcare",
+                "primary care",
+                "clinics"
+            ]
+        },
+        {
+            "id": "fda",
+            "name": "U.S. Food and Drug Administration",
+            "organization": "FDA",
+            "url": "https://www.fda.gov/",
+            "category": "Medication and Food Safety",
+            "description": "Information about medication safety, food safety, medical devices and product recalls.",
+            "topics": [
+                "medications",
+                "food safety",
+                "drug safety",
+                "medical devices",
+                "product recalls"
+            ]
+        },
+        {
+            "id": "healthcare-gov",
+            "name": "HealthCare.gov",
+            "organization": "U.S. Department of Health and Human Services",
+            "url": "https://www.healthcare.gov/",
+            "category": "Health Insurance",
+            "description": "Information about health insurance coverage and the federal health insurance marketplace.",
+            "topics": [
+                "health insurance",
+                "health coverage",
+                "insurance marketplace",
+                "healthcare costs"
+            ]
+        }
+    ]
+}

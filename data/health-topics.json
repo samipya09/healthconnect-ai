@@ -1,0 +1,83 @@
+{
+    "name": "HealthConnect AI Educational Knowledge Base",
+    "version": "1.0.0",
+    "description": "Curated general health education with authoritative source references.",
+    "topics": [
+        {
+            "id": "dehydration",
+            "title": "Dehydration",
+            "category": "General Health",
+            "keywords": [
+                "dehydration",
+                "hydration",
+                "fluid loss",
+                "water"
+            ],
+            "summary": "Dehydration occurs when the body loses more fluid than it receives and no longer has enough fluid to function normally.",
+            "keyPoints": [
+                "Fluid loss can occur through sweating, vomiting, diarrhea or fever.",
+                "Insufficient fluid intake can also contribute to dehydration.",
+                "Severe dehydration can be life-threatening."
+            ],
+            "source": {
+                "organization": "MedlinePlus",
+                "title": "Dehydration",
+                "url": "https://medlineplus.gov/dehydration.html"
+            },
+            "relatedResourceIds": [
+                "medlineplus"
+            ]
+        },
+        {
+            "id": "sleep",
+            "title": "Healthy Sleep",
+            "category": "General Wellness",
+            "keywords": [
+                "sleep",
+                "sleep health",
+                "sleep habits",
+                "sleep quality"
+            ],
+            "summary": "Adequate, good-quality sleep supports physical health, emotional well-being and daily functioning.",
+            "keyPoints": [
+                "A consistent sleeping and waking schedule can support healthy sleep.",
+                "A quiet, dark and comfortable bedroom may improve sleep quality.",
+                "Persistent sleeping difficulties should be discussed with a healthcare professional."
+            ],
+            "source": {
+                "organization": "MedlinePlus",
+                "title": "Healthy Sleep",
+                "url": "https://medlineplus.gov/healthysleep.html"
+            },
+            "relatedResourceIds": [
+                "medlineplus"
+            ]
+        },
+        {
+            "id": "anxiety",
+            "title": "Anxiety",
+            "category": "Mental Health",
+            "keywords": [
+                "anxiety",
+                "anxiety disorders",
+                "worry",
+                "mental health"
+            ],
+            "summary": "Occasional anxiety is a normal experience. Persistent or worsening anxiety that interferes with everyday activities may indicate an anxiety disorder.",
+            "keyPoints": [
+                "Anxiety can affect emotional and physical well-being.",
+                "Professional support is available for anxiety disorders.",
+                "Persistent anxiety that interferes with daily life should be discussed with a healthcare professional."
+            ],
+            "source": {
+                "organization": "NIH MedlinePlus Magazine",
+                "title": "Anxiety: What you need to know",
+                "url": "https://magazine.medlineplus.gov/article/anxiety-what-you-need-to-know"
+            },
+            "relatedResourceIds": [
+                "nimh",
+                "medlineplus"
+            ]
+        }
+    ]
+}

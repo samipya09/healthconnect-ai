@@ -1,0 +1,932 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="HealthConnect AI helps users understand general health information and discover trusted healthcare resources.">
+
+    <title>HealthConnect AI | Your Health, Simplified</title>
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+
+    <link rel="stylesheet" href="styles.css">
+    <script type="module" src="script.js"></script>
+    <script type="module" src="site.js"></script>
+    <script type="module" src="navigation.js"></script>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+<header class="header">
+    <nav class="navbar container">
+        <a href="#home" class="logo">
+    <img
+        src="./favicon.svg"
+        alt=""
+        class="brand-icon"
+        width="30"
+        height="30"
+    >
+    <span class="brand-name">
+        HealthConnect <span>AI</span>
+    </span>
+</a>
+
+        <ul class="nav-links" id="primary-navigation">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#resources">Resources</a></li>
+            <li><a href="#partners">Partners</a></li>
+            <li><a href="#about">About</a></li>
+        </ul>
+
+        <a href="#assistant" class="btn btn-primary nav-ask">
+            Ask AI
+        </a>
+
+        <button
+            class="mobile-menu-toggle"
+            type="button"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="primary-navigation">
+
+            <span></span>
+            <span></span>
+            <span></span>
+
+        </button>
+    </nav>
+</header>
+
+    <main>
+
+
+<!-- Hero Section -->
+<section id="home" class="hero">
+    <div class="container hero-content">
+
+        <div class="hero-copy">
+
+            <p class="eyebrow">
+                HEALTH INFORMATION, CONNECTED
+            </p>
+
+            <h1>
+                Understand health.
+                <span>Connect with support.</span>
+            </h1>
+
+            <p class="hero-description">
+                Specialized AI agents working together
+                to make trusted health information,
+                healthcare resources and community
+                support more accessible.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#assistant" class="btn btn-primary">
+                    Ask HealthConnect
+                </a>
+
+                <a href="#resources" class="btn btn-secondary">
+                    Explore Resources
+                </a>
+            </div>
+
+            <p class="hero-trust">
+                Source-grounded information &middot;
+                Consent-based collaboration
+            </p>
+
+        </div>
+
+        <div class="hero-visual">
+
+            <div class="network-heading">
+                <span class="network-label">
+                    MULTI-AGENT NETWORK
+                </span>
+                <h2>Intelligence, connected.</h2>
+            </div>
+
+            <div class="network-diagram">
+
+                <svg class="network-connections"
+                     viewBox="0 0 400 320"
+                     preserveAspectRatio="none"
+                     aria-hidden="true">
+
+                    <line x1="200" y1="160"
+                          x2="85" y2="55"/>
+
+                    <line x1="200" y1="160"
+                          x2="315" y2="55"/>
+
+                    <line x1="200" y1="160"
+                          x2="85" y2="265"/>
+
+                    <line class="partner-connection"
+                          x1="200" y1="160"
+                          x2="315" y2="265"/>
+
+                </svg>
+
+                <div class="network-node node-education">
+                    <span class="node-type">SPECIALIST</span>
+                    <strong>Health Education</strong>
+                </div>
+
+                <div class="network-node node-resource">
+                    <span class="node-type">SPECIALIST</span>
+                    <strong>Resource Finder</strong>
+                </div>
+
+                <div class="network-core">
+
+                    <svg viewBox="0 0 48 48"
+                         fill="none"
+                         aria-hidden="true">
+                        <path d="M4 24H14L20 10L28 38L34 24H44"
+                              stroke="currentColor"
+                              stroke-width="3"
+                              stroke-linecap="round"
+                              stroke-linejoin="round"/>
+                    </svg>
+
+                    <strong>HealthConnect</strong>
+                    <small>Coordinator</small>
+
+                </div>
+
+                <div class="network-node node-safety">
+                    <span class="node-type">SPECIALIST</span>
+                    <strong>Health Safety</strong>
+                </div>
+
+                <div class="network-node node-partner">
+                    <span class="node-type">EXTERNAL PARTNER</span>
+                    <strong>CommunityCare AI</strong>
+                </div>
+
+            </div>
+
+            <p class="network-caption">
+                Browser-based agents.
+                Independent websites.
+                Visitor-controlled collaboration.
+            </p>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- Platform Overview -->
+<section class="platform-overview"
+         aria-label="Platform overview">
+
+    <div class="container overview-grid">
+
+        <div class="overview-item">
+            <strong>4</strong>
+            <span>Local AI Agents</span>
+        </div>
+
+        <div class="overview-item">
+            <strong>8</strong>
+            <span>Trusted Health Resources</span>
+        </div>
+
+        <div class="overview-item">
+            <strong>3</strong>
+            <span>Curated Health Topics</span>
+        </div>
+
+        <div class="overview-item">
+            <strong>1</strong>
+            <span>Connected Partner Network</span>
+        </div>
+
+    </div>
+</section>
+
+
+
+<!-- Features Section -->
+<section id="features" class="section features-section">
+    <div class="container">
+
+        <p class="section-eyebrow">
+            BUILT FOR BETTER ACCESS
+        </p>
+
+        <h2>More than a health chatbot.</h2>
+
+        <p class="section-description">
+            Specialized agents. Trusted sources.
+            Connected support.
+        </p>
+
+        <div class="feature-grid">
+
+            <!-- Health Education -->
+            <article class="feature-card">
+
+                <div class="feature-icon">
+                    <svg viewBox="0 0 24 24"
+                         fill="none"
+                         stroke="currentColor"
+                         stroke-width="1.8"
+                         stroke-linecap="round"
+                         stroke-linejoin="round"
+                         aria-hidden="true">
+                        <path d="M12 7v14"/>
+                        <path d="M3 18V4c4-1 7 0 9 3
+                                 2-3 5-4 9-3v14
+                                 c-4-1-7 0-9 3
+                                 -2-3-5-4-9-3Z"/>
+                    </svg>
+                </div>
+
+                <h3>Health Education</h3>
+
+                <p>
+                    Understand general health concepts
+                    through curated educational information
+                    and clear, accessible explanations.
+                </p>
+
+                <span class="feature-agent">
+                    Education Agent
+                </span>
+
+            </article>
+
+            <!-- Resource Discovery -->
+            <article class="feature-card">
+
+                <div class="feature-icon">
+                    <svg viewBox="0 0 24 24"
+                         fill="none"
+                         stroke="currentColor"
+                         stroke-width="1.8"
+                         stroke-linecap="round"
+                         aria-hidden="true">
+                        <circle cx="10.5" cy="10.5" r="6.5"/>
+                        <path d="m16 16 5 5"/>
+                    </svg>
+                </div>
+
+                <h3>Trusted Resources</h3>
+
+                <p>
+                    Discover established healthcare
+                    organizations and reliable information
+                    through our curated resource directory.
+                </p>
+
+                <span class="feature-agent">
+                    Resource Finder Agent
+                </span>
+
+            </article>
+
+            <!-- Safety Guidance -->
+            <article class="feature-card">
+
+                <div class="feature-icon">
+                    <svg viewBox="0 0 24 24"
+                         fill="none"
+                         stroke="currentColor"
+                         stroke-width="1.8"
+                         stroke-linecap="round"
+                         stroke-linejoin="round"
+                         aria-hidden="true">
+                        <path d="M12 3 21 7v5
+                                 c0 5-5 8-9 10
+                                 -4-2-9-5-9-10V7Z"/>
+                        <path d="m8 12 3 3 5-6"/>
+                    </svg>
+                </div>
+
+                <h3>Safety Guidance</h3>
+
+                <p>
+                    Explore health information within
+                    responsible medical boundaries,
+                    without personalized diagnoses
+                    or treatment recommendations.
+                </p>
+
+                <span class="feature-agent">
+                    Health Safety Agent
+                </span>
+
+            </article>
+
+            <!-- Partner Collaboration -->
+            <article class="feature-card feature-partner">
+
+                <div class="feature-icon">
+                    <svg viewBox="0 0 24 24"
+                         fill="none"
+                         stroke="currentColor"
+                         stroke-width="1.8"
+                         stroke-linecap="round"
+                         stroke-linejoin="round"
+                         aria-hidden="true">
+                        <rect x="9" y="2" width="6" height="6" rx="1"/>
+                        <rect x="2" y="16" width="6" height="6" rx="1"/>
+                        <rect x="16" y="16" width="6" height="6" rx="1"/>
+                        <path d="M12 8v4M5 16v-4h14v4"/>
+                    </svg>
+                </div>
+
+                <h3>Connected Support</h3>
+
+                <p>
+                    Discover affordable healthcare and
+                    community assistance through
+                    consent-based collaboration with
+                    an independent partner website.
+                </p>
+
+                <span class="feature-agent">
+                    CommunityCare AI
+                </span>
+
+            </article>
+
+        </div>
+
+    </div>
+</section>
+
+
+
+
+<!-- AI Assistant Section -->
+<section id="assistant"
+         class="assistant"
+         aria-labelledby="assistant-heading">
+
+    <div class="container">
+
+        <div class="assistant-intro">
+
+            <p class="section-eyebrow">
+                YOUR CONNECTED HEALTH ASSISTANT
+            </p>
+
+            <h2 id="assistant-heading">
+                Better questions. Trusted answers.
+            </h2>
+
+            <p class="assistant-description">
+                Explore health information, discover trusted resources
+                and connect with community support through
+                collaborative AI agents.
+            </p>
+
+            <div class="assistant-capabilities">
+                <span>4 local agents</span>
+                <span>1 partner network</span>
+                <span>Consent-based collaboration</span>
+            </div>
+
+        </div>
+
+        <!-- Suggested Questions -->
+        <div class="assistant-starters">
+
+            <h3>Not sure where to start?</h3>
+
+            <p>Try one of these questions in the assistant below.</p>
+
+            <div class="suggested-questions">
+
+    <button type="button"
+            class="question-card"
+            data-question="What is dehydration?">
+
+        <span class="question-category">
+            Health Education
+        </span>
+
+        <strong>What is dehydration?</strong>
+
+        <span class="question-description">
+            Understand a common health concept.
+        </span>
+
+    </button>
+
+    <button type="button"
+            class="question-card"
+            data-question="Where can I learn about diabetes?">
+
+        <span class="question-category">
+            Resource Discovery
+        </span>
+
+        <strong>Where can I learn about diabetes?</strong>
+
+        <span class="question-description">
+            Discover trusted healthcare resources.
+        </span>
+
+    </button>
+
+    <button type="button"
+            class="question-card partner-question"
+            data-question="Where can someone without insurance find healthcare?">
+
+        <span class="question-category">
+            Partner Collaboration
+        </span>
+
+        <strong>
+            Where can someone without insurance find healthcare?
+        </strong>
+
+        <span class="question-description">
+            Explore affordable healthcare resources.
+        </span>
+
+    </button>
+
+    <button type="button"
+            class="question-card partner-question"
+            data-question="What is anxiety, and where can someone find affordable mental health support?">
+
+        <span class="question-category">
+            Multi-Agent Collaboration
+        </span>
+
+        <strong>
+            What is anxiety, and where can someone find affordable mental health support?
+        </strong>
+
+        <span class="question-description">
+            Combine health education and community assistance.
+        </span>
+
+    </button>
+
+</div>
+
+        </div>
+
+        <!-- Safety and Privacy -->
+        <div class="assistant-safety">
+
+            <div class="assistant-safety-icon">
+                <svg viewBox="0 0 24 24"
+                     fill="none"
+                     stroke="currentColor"
+                     stroke-width="1.7"
+                     stroke-linecap="round"
+                     stroke-linejoin="round"
+                     aria-hidden="true">
+                    <path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11z"/>
+                    <path d="m9 12 2 2 4-4"/>
+                </svg>
+            </div>
+
+            <div class="assistant-safety-content">
+
+                <h3>Designed for responsible exploration</h3>
+
+                <p>
+                    Educational information only. Avoid sharing
+                    sensitive personal or medical information.
+                    Partner collaboration requires your permission.
+                </p>
+
+                <details class="assistant-privacy-details">
+
+                    <summary>Medical, privacy and consent information</summary>
+
+                    <p>
+                        HealthConnect AI does not provide medical diagnoses,
+                        prescriptions or personalized treatment plans.
+                        In an emergency, contact local emergency services.
+                    </p>
+
+                    <p>
+                        Your messages and relevant website data are sent
+                        to the AI provider selected in your model settings.
+                        Do not share medical records, identifying information
+                        or other sensitive data.
+                    </p>
+
+                    <p>
+                        Review partner requests before approving them.
+                        Choosing Always allow skips further consent
+                        prompts for that host until the page is reloaded.
+                    </p>
+
+                </details>
+
+            </div>
+
+        </div>
+
+        <!-- Assistant Runtime -->
+        <div class="assistant-workspace">
+
+            <p id="assistant-status" role="status">
+                Connecting the assistant... If this message stays,
+                the assistant could not load. You can still use
+                the healthcare resource directory directly.
+            </p>
+
+            <div id="agent-app">
+
+                <div data-ns-slot="header"></div>
+
+                <div class="assistant-panels">
+
+                    <div data-ns-slot="chat"></div>
+
+                    <div data-ns-slot="agents"></div>
+
+                </div>
+
+                <div data-ns-slot="settings"></div>
+
+            </div>
+
+        </div>
+
+        <p class="assistant-footer-note">
+            AI-generated responses may contain errors.
+            Always verify important information with the original source.
+        </p>
+
+    </div>
+
+</section>
+
+
+
+<!-- Trusted Resources -->
+<section id="resources"
+         class="section resource-section"
+         aria-labelledby="resources-heading">
+
+    <div class="container">
+
+        <p class="eyebrow">EXPLORE WITH CONFIDENCE</p>
+
+        <h2 id="resources-heading">
+            Trusted information starts here.
+        </h2>
+
+        <p class="section-description">
+            Explore our curated directory of established
+            healthcare and public health organizations.
+        </p>
+
+        <div class="resource-toolbar">
+
+            <div class="resource-controls">
+
+                <div class="resource-search-wrapper">
+
+                    <svg width="22" height="22"
+                         viewBox="0 0 24 24"
+                         fill="none"
+                         stroke="currentColor"
+                         stroke-width="1.8"
+                         aria-hidden="true">
+                        <circle cx="11" cy="11" r="7"></circle>
+                        <path d="m20 20-4-4"></path>
+                    </svg>
+
+                    <input
+                        type="search"
+                        id="resource-search"
+                        placeholder="Search health resources..."
+                        aria-label="Search healthcare resources"
+                    >
+
+                </div>
+
+                <select
+                    id="category-filter"
+                    aria-label="Filter resources by category">
+                    <option value="all">All Categories</option>
+                </select>
+
+            </div>
+
+            <p id="resource-count" role="status">
+                Loading healthcare resources...
+            </p>
+
+        </div>
+
+        <div id="resource-grid" class="resource-grid">
+            <!-- Resources are generated using JavaScript -->
+        </div>
+
+        <div id="no-resources" hidden>
+
+            <h3>No matching resources</h3>
+
+            <p>
+                Try a different keyword or select another
+                resource category.
+            </p>
+
+        </div>
+
+        <div class="resource-directory-note">
+            <strong>About these resources</strong>
+
+            <p>
+                This directory connects you with established
+                organizations and their official websites.
+                Resources are provided for educational purposes
+                and do not replace professional medical advice.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- Partner Network Section -->
+<section id="partners" class="section partner-section">
+    <div class="container">
+
+        <p class="section-eyebrow">
+            THE CONNECTED AGENTIC WEB
+        </p>
+
+        <h2>Independent websites. Shared intelligence.</h2>
+
+        <p class="section-description">
+            Connecting health education with community
+            support through visitor-approved collaboration.
+        </p>
+
+        <div class="partner-network-grid">
+
+            <!-- HealthConnect -->
+            <article class="partner-platform local-platform">
+
+                <div class="platform-icon">
+                    <svg viewBox="0 0 24 24"
+                         fill="none"
+                         stroke="currentColor"
+                         stroke-width="1.8"
+                         stroke-linecap="round"
+                         stroke-linejoin="round"
+                         aria-hidden="true">
+                        <path d="M3 12h5l3-7 4 14 3-7h3"/>
+                    </svg>
+                </div>
+
+                <span class="platform-type">
+                    LOCAL AGENT NETWORK
+                </span>
+
+                <h3>HealthConnect AI</h3>
+
+                <p>
+                    Health education, trusted healthcare
+                    resources and responsible safety guidance.
+                </p>
+
+                <span class="platform-count">
+                    4 Local AI Agents
+                </span>
+
+            </article>
+
+            <!-- Consent Connection -->
+            <div class="partner-connector">
+
+                <svg viewBox="0 0 24 24"
+                     fill="none"
+                     stroke="currentColor"
+                     stroke-width="1.8"
+                     stroke-linecap="round"
+                     stroke-linejoin="round"
+                     aria-hidden="true">
+                    <path d="M12 3 21 7v5
+                             c0 5-5 8-9 10
+                             -4-2-9-5-9-10V7Z"/>
+                    <path d="m8 12 3 3 5-6"/>
+                </svg>
+
+                <span class="connector-arrow"
+                      aria-hidden="true">
+                    &#8596;
+                </span>
+
+                <strong>User Consent</strong>
+
+                <small>Cross-site collaboration</small>
+
+            </div>
+
+            <!-- CommunityCare -->
+            <article class="partner-platform external-platform">
+
+                <div class="platform-icon">
+                    <svg viewBox="0 0 24 24"
+                         fill="none"
+                         stroke="currentColor"
+                         stroke-width="1.8"
+                         stroke-linecap="round"
+                         stroke-linejoin="round"
+                         aria-hidden="true">
+                        <circle cx="12" cy="5" r="3"/>
+                        <circle cx="5" cy="10" r="2.5"/>
+                        <circle cx="19" cy="10" r="2.5"/>
+                        <path d="M7 21v-4a5 5 0 0 1 10 0v4"/>
+                        <path d="M2 21v-4a3 3 0 0 1 4-3"/>
+                        <path d="M22 21v-4a3 3 0 0 0-4-3"/>
+                    </svg>
+                </div>
+
+                <span class="platform-type">
+                    EXTERNAL AGENT NETWORK
+                </span>
+
+                <h3>CommunityCare AI</h3>
+
+                <p>
+                    Affordable healthcare, health coverage,
+                    mental health resources and community
+                    assistance programs.
+                </p>
+
+                <span class="platform-count">
+                    3 Partner AI Agents
+                </span>
+
+            </article>
+
+        </div>
+
+        <!-- Collaboration Workflow -->
+        <div class="collaboration-workflow">
+
+            <h3>How collaboration works</h3>
+
+            <div class="workflow-grid">
+
+                <article class="workflow-step">
+                    <span class="workflow-number">01</span>
+                    <h4>Ask a question</h4>
+                    <p>
+                        Ask HealthConnect about health
+                        information or community resources.
+                    </p>
+                </article>
+
+                <article class="workflow-step">
+                    <span class="workflow-number">02</span>
+                    <h4>Approve collaboration</h4>
+                    <p>
+                        Review the partner request and
+                        decide whether to allow or decline it.
+                    </p>
+                </article>
+
+                <article class="workflow-step">
+                    <span class="workflow-number">03</span>
+                    <h4>Receive connected answers</h4>
+                    <p>
+                        The partner network runs in your
+                        browser and retrieves relevant
+                        public resources through shared actions.
+                    </p>
+                </article>
+
+            </div>
+
+        </div>
+
+        <!-- Privacy Notice -->
+        <div class="partner-privacy">
+
+            <div class="privacy-icon">
+                <svg viewBox="0 0 24 24"
+                     fill="none"
+                     stroke="currentColor"
+                     stroke-width="1.8"
+                     stroke-linecap="round"
+                     stroke-linejoin="round"
+                     aria-hidden="true">
+                    <rect x="4" y="10" width="16"
+                          height="12" rx="2"/>
+                    <path d="M8 10V6a4 4 0 0 1 8 0v4"/>
+                    <path d="M12 15v3"/>
+                </svg>
+            </div>
+
+            <div>
+                <h4>Visitor-controlled collaboration</h4>
+
+                <p>
+                    Partner requests require your consent.
+                    Please avoid sharing sensitive personal
+                    or medical information. HealthConnect
+                    provides educational information and
+                    resource navigation, not medical advice.
+                </p>
+            </div>
+
+        </div>
+
+        <!-- Partner Website Link -->
+        <div class="partner-buttons">
+
+            <a id="communitycare-partner-link"
+               href="http://127.0.0.1:8082/"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="btn partner-visit-button">
+                Explore CommunityCare AI &#8599;
+            </a>
+
+            <a href="#assistant"
+               class="btn btn-secondary">
+                Try Agent Collaboration
+            </a>
+
+        </div>
+
+    </div>
+</section>
+
+        <!-- About Section -->
+        <section id="about" class="section about-section">
+            <div class="container">
+
+                <h2>About HealthConnect AI</h2>
+
+                <p>
+                    HealthConnect AI is an open-source project exploring
+                    how collaborative AI agents can make reliable health
+                    information more accessible and understandable.
+                </p>
+
+                <p>
+                    The project is being developed for the Open Agentic
+                    Web Challenge using open web technologies and
+                    interoperable AI agent systems.
+                </p>
+
+            </div>
+        </section>
+
+        <!-- Medical Disclaimer -->
+        <section class="disclaimer">
+            <div class="container">
+
+                <h3>Important Medical Disclaimer</h3>
+
+                <p>
+                    HealthConnect AI is intended for educational and
+                    informational purposes only. It does not provide
+                    medical diagnoses, treatment plans, or personalized
+                    medical advice.
+                </p>
+
+                <p>
+                    Always consult a qualified healthcare professional
+                    regarding medical concerns. In a medical emergency,
+                    contact your local emergency services.
+                </p>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+
+            <p>&copy; 2026 HealthConnect AI.</p>
+
+            <p>
+                An open-source project for the Open Agentic Web Challenge.
+            </p>
+
+        </div>
+    </footer>
+
+</body>
+</html>

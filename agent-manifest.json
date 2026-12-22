@@ -1,0 +1,106 @@
+
+{
+    "brand": "HealthConnect AI Assistant",
+
+    "networks": [
+        {
+            "name": "healthconnect",
+            "front_man": "healthconnect_coordinator",
+            "hocon": "./healthconnect.network.json",
+
+            "description": "Explore general health education, trusted healthcare resources and consent-based collaboration with CommunityCare AI for public community resource navigation.",
+
+            "tags": [
+                "agentified-website",
+                "healthcare",
+                "health-education",
+                "resource-discovery",
+                "multi-agent"
+            ],
+
+            "sample_queries": [
+                "What is dehydration?",
+                "How can I improve my sleep habits?",
+                "Where can I find reliable information about diabetes?",
+                "Where can someone without insurance find healthcare?",
+                "What is anxiety, and where can someone find affordable mental health support?",
+                "Can you diagnose my medical condition?"
+            ]
+        }
+    ],
+
+    "llm_router": {
+        "base_url": "https://api.otari.ai/api/v1",
+        "mock": false,
+        "byok_router": "https://api.otari.ai/api/v1"
+    },
+
+    "allowed_peers": [
+        "http://127.0.0.1:8082"
+    ],
+
+    "peer_policy": {
+        "mode": "closed",
+        "deny_origins": [],
+        "note": "HealthConnect may call CommunityCare AI after visitor consent. Partner access is restricted to approved origins."
+    },
+
+    "agent_mcp": {
+        "protocol": "nsdeploy-agent-mcp/v1",
+        "network": "healthconnect",
+        "front_man": "healthconnect_coordinator",
+        "available": false,
+        "reason": "This is a static bundle; a public MCP facade requires an application host."
+    },
+
+    "theme": {
+        "primary": "#0f766e"
+    },
+
+    "linking": {
+        "protocol": "nsdeploy-link/v1",
+
+        "exports": [
+            {
+                "network": "healthconnect",
+                "front_man": "healthconnect_coordinator",
+                "aliases": [
+                    "healthconnect",
+                    "healthconnect_coordinator"
+                ],
+                "url": "healthconnect"
+            }
+        ],
+
+        "imports": [],
+
+        "link_updates": {
+            "mode": "browser-local"
+        }
+    },
+
+    "deployment": {
+        "mode": "static",
+        "self_contained_runtime": true,
+        "browser_mock": false,
+        "direct_byok": true,
+        "direct_mcp_requires_cors": true,
+        "public_mcp_facade": false
+    },
+
+    "actions": {
+        "version": 1,
+        "module": "./site-actions.js",
+        "bridge": "./bridge/action-bridge.html",
+
+        "agentTools": [
+            "get_health_resources",
+            "search_health_resources",
+            "get_resource_by_id",
+            "get_resource_categories",
+            "get_health_topics",
+            "search_health_topics",
+            "get_partner_information"
+        ]
+    }
+}

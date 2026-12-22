@@ -1,0 +1,10 @@
+{
+  "networks": [
+    {
+      "name": "healthconnect"
+    }
+  ],
+  "actions": {
+    "version": 1
+  }
+}

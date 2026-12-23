@@ -18,7 +18,7 @@ const originalFetch = globalThis.fetch;
 
 const originalDocument = globalThis.document;
 
-const partnerURL = "http://127.0.0.1:8082/";
+const partnerURL = "https://communitycare-agentic.netlify.app/";
 
 
 /* ========================================

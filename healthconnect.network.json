@@ -18,7 +18,7 @@
     "version": 1
   },
   "link_labels": {
-    "http://127.0.0.1:8082/communitycare": "CommunityCare AI"
+    "https://communitycare-agentic.netlify.app/communitycare": "CommunityCare AI"
   },
   "commondefs": {
     "replacement_strings": {
@@ -51,7 +51,7 @@
         "health_education",
         "resource_finder",
         "health_safety",
-        "http://127.0.0.1:8082/communitycare"
+        "https://communitycare-agentic.netlify.app/communitycare"
       ]
     },
     {

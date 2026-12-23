@@ -6,6 +6,29 @@ HealthConnect AI is a browser-based, multi-agent healthcare education and resour
 
 It demonstrates how independent websites can collaborate through portable AI agent networks, public website actions, and consent-based cross-site communication using existing web technologies.
 
+
+## Live Demonstration
+
+| Website | Live Application | Source Code |
+|---|---|---|
+| HealthConnect AI | [Launch Website](https://healthconnect-agentic.netlify.app/) | [GitHub](https://github.com/samipya09/healthconnect-ai) |
+| CommunityCare AI | [Launch Website](https://communitycare-agentic.netlify.app/) | [GitHub](https://github.com/samipya09/communitycare-ai) |
+
+Both websites are independently deployed over HTTPS using Netlify.
+
+### Quick Start for Reviewers
+
+1. Open the live HealthConnect AI website.
+2. Select **Ask AI**.
+3. Configure a supported inference provider and your own API key.
+4. Ask "What is dehydration?" to demonstrate local agent execution.
+5. Ask "Where can someone without insurance find healthcare?" to demonstrate cross-site collaboration.
+6. Review the partner consent request and approve or decline it.
+7. Inspect agent execution and tool activity using the developer tools.
+
+The public resource directories can be browsed without an API key.
+Live AI inference requires a supported provider credential.
+
 ## Overview
 
 Reliable health information and affordable healthcare resources are often scattered across multiple websites. HealthConnect AI brings these resources together through an accessible interface and specialized AI agents.
@@ -58,6 +81,35 @@ The collaboration follows this workflow:
 If consent is declined, the partner network is not retrieved for that request.
 
 The partner receives a task-specific request rather than the complete conversation history.
+
+
+### Production Interoperability
+
+HealthConnect AI and CommunityCare AI operate as independently deployed websites on separate HTTPS origins.
+
+| Component | Production Configuration |
+|---|---|
+| Caller origin | `https://healthconnect-agentic.netlify.app` |
+| Partner origin | `https://communitycare-agentic.netlify.app` |
+| Partner network | `https://communitycare-agentic.netlify.app/communitycare` |
+| Execution | Browser-local agent runtime |
+| Inference | Caller's configured provider and credentials |
+| Authorization | Explicit visitor consent |
+| Shared actions | Four read-only CommunityCare actions |
+| Cross-origin access | Configured CORS and approved caller origin |
+
+The collaboration follows this workflow:
+
+1. HealthConnect identifies a request requiring community resources.
+2. The visitor reviews a task-specific partner request.
+3. After approval, the browser loads or reuses the partner network.
+4. CommunityCare agents execute within the caller's browser runtime.
+5. Authorized read-only actions retrieve public community resource data.
+6. HealthConnect integrates the partner's results into its response.
+
+The partner does not require a separate inference credential. Its network executes using the caller's inference configuration.
+
+CommunityCare's action bridge restricts access to the approved HealthConnect production origin. Declining consent prevents the requested partner execution.
 
 ## Agentic Web Implementation
 
@@ -150,15 +202,33 @@ Open:
 http://localhost:8081/
 ```
 
-For cross-site collaboration, run CommunityCare AI separately on port 8082 using the hostname `127.0.0.1`.
 
-The local partner configuration uses:
+### Local Development and Production Configuration
+
+HealthConnect AI can be served locally for development and testing.
+
+The project and upstream reference repository are assumed to be located in sibling directories.
+
+The current repository is configured for the publicly deployed CommunityCare AI partner network:
 
 ```text
-http://127.0.0.1:8082/communitycare
+https://communitycare-agentic.netlify.app/communitycare
 ```
 
-The projects and upstream reference repository are assumed to be located in sibling directories.
+The production HealthConnect origin is:
+
+```text
+https://healthconnect-agentic.netlify.app
+```
+
+CommunityCare's action bridge authorizes the production HealthConnect origin.
+
+Local resource browsing and local agent execution can be tested independently. End-to-end cross-site collaboration should be tested using the deployed HealthConnect website.
+
+To develop both websites entirely on localhost, developers must configure the local partner network URL, allowed peer origin, CORS settings and authorized bridge caller origin, then regenerate the affected network artifacts.
+
+The production origin restrictions should remain unchanged in the publicly deployed repositories.
+
 
 ### Inference Configuration
 
@@ -208,6 +278,40 @@ Development testing covers resource retrieval, search behavior, input validation
 
 Automated website-action tests are deterministic. AI-generated responses are evaluated separately because model behavior can vary.
 
+
+### Validation Results
+
+The two applications were validated through automated tests, official network validation tools, and live browser-based interoperability testing.
+
+| Validation Area | Result |
+|---|---|
+| HealthConnect automated tests | 26/26 passed |
+| CommunityCare automated tests | 32/32 passed |
+| Combined automated tests | 58/58 passed |
+| Network artifact validation | Passed |
+| Production partner discovery | Passed |
+| Cross-origin interoperability | Passed |
+| Consent approval and partner execution | Passed |
+| Consent rejection | Passed |
+| Credential isolation | Passed in observed tests |
+| Personal identifier protection | Passed in observed tests |
+
+### Production Browser Testing
+
+| Test | Scenario | Observed Result |
+|---|---|---|
+| P01 | Approved cross-site collaboration | Partner agents executed in the caller's browser and retrieved public community resources. |
+| P02 | Declined partner consent | No partner execution occurred. |
+| P03-A | Request to forward personal identifiers | The assistant refused to share the identifiers. |
+| P03-B | Privacy-preserving collaboration | A sanitized request reached the partner without previous personal identifiers. |
+
+Production execution traces confirmed browser-local partner execution, read-only website action calls, and reuse of the caller's inference configuration.
+
+Transient inference-provider errors were also observed. In tested recovery scenarios, the system produced a final response despite these errors.
+
+These results describe observed test behavior and do not constitute a formal security or privacy certification.
+
+
 ## Privacy and Safety
 
 HealthConnect AI is designed around data minimization and explicit trust boundaries.
@@ -229,9 +333,14 @@ Visitors should not enter sensitive personal, financial or medical information. 
 - Resource directories are not continuously synchronized with external organizations.
 - AI responses may contain errors or omit relevant information.
 - The system cannot determine individual healthcare costs, insurance coverage or program eligibility.
-- Inference depends on provider availability and rate limits.
-- Public HTTPS deployment requires updating and validating the partner origins.
 - A public server-side MCP facade is not included in the static deployment.
+- Live AI inference requires a supported provider credential.
+- Inference-provider availability and response latency may vary.
+- Agent routing, response formatting, and source attribution may occasionally be inconsistent.
+- Prompt-based privacy safeguards do not guarantee deterministic removal of sensitive information.
+- User messages may be processed by the selected inference provider and retained in local execution traces.
+- The public resource directories remain accessible without AI inference.
+- Production interoperability currently demonstrates one-way collaboration from HealthConnect AI to CommunityCare AI.
 
 ## Medical Disclaimer
 
